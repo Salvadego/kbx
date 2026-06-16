@@ -1,0 +1,3 @@
+[target.kb2xbox]
+aliases = ["c99", "libevdev"]
+sources = ["main.c"]
